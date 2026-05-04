@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>808 FM Song Submission</title>
+</head>
+<body>
+    <h1>Submit Your Song to 808 FM</h1>
+    <form action="https://formspree.io/f/meenagjr" method="POST">
+        <label for="artistName">Artist Name:</label><br>
+        <input type="text" id="artistName" name="artistName" required><br><br>
+
+        <label for="socialLink">Social Platform Link:</label><br>
+        <input type="url" id="socialLink" name="socialLink" required><br><br>
+
+        <label for="description">Song Description:</label><br>
+        <textarea id="description" name="description" rows="5" required></textarea><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
